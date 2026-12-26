@@ -1,12 +1,12 @@
 {
- "name": "1만번 반복해서 안될 건 없다",
- "short_name": "1만번",
+ "name": "한능검 심화 한 줄 문제",
+ "short_name": "한능검",
  "lang": "ko",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#86c0bc",
- "theme_color": "#86c0bc",
+ "background_color": "#2145c3",
+ "theme_color": "#2145c3",
  "description": "한능검 심화 한 줄 문제 1,500개",
  "icons": [
   {
