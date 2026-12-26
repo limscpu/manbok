@@ -1,0 +1,29 @@
+{
+ "name": "1만번 반복해서 안될 건 없다",
+ "short_name": "1만번",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#86c0bc",
+ "theme_color": "#86c0bc",
+ "description": "한능검 심화 한 줄 문제 1,500개",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
